@@ -3,7 +3,7 @@ title: "Why Do I Write Less When I’m Happy?"
 date: 2026-12-28
 permalink: /posts/2026/12/why-do-i-write-less-when-im-happy/
 excerpt: "Does suffering make us more productive and creative?"
-first_paragraph: "Last summer I went through a few emotional upheavals. In the difficult stretches of my relationship, I threw myself into work, and ideas came more readily. Meanwhile, I felt the urge to understand why people behave as they do, what gives life meaning, and how the universe came to exist. When things got better, I had answered very few of these questions, but I could live quite comfortably with that, and I’ve written fewer posts on philosophy and neuroscience."
+first_paragraph: "Last summer I went through a few emotional upheavals. In the difficult stretches of my relationship, I enjoyed conducting research and ideas came more readily. I also felt the urge to understand why people behave as they do, what gives life meaning, and how the universe came to exist. When things got better, I had answered very few of these questions, but I could live quite comfortably with that, and I’ve written fewer posts on philosophy and neuroscience."
 header:
   teaser: posts/plum-blossoms-bitter-cold.jpg
 tags:
@@ -21,7 +21,7 @@ tags:
 
 Are emotional setbacks associated with curiosity and creativity?
 
-Last summer I went through a few emotional upheavals. In the difficult stretches of my relationship, I threw myself into work, and ideas came more readily. Meanwhile, I felt the urge to understand why people behave as they do, what gives life meaning, and how the universe came to exist. When things got better, I had answered very few of these questions, but I could live quite comfortably with that, and I’ve written fewer posts on philosophy and neuroscience.
+Last summer I went through a few emotional upheavals. In the difficult stretches of my relationship, I enjoyed conducting research and ideas came more readily. I also felt the urge to understand why people behave as they do, what gives life meaning, and how the universe came to exist. When things got better, I had answered very few of these questions, but I could live quite comfortably with that, and I’ve written fewer posts on philosophy and neuroscience.
 
 Does suffering make humans more productive and creative? Here I want to share my journey in seeking an explanation for this phenomenon and my attempts to arrive at a universal model through it.
 
@@ -37,7 +37,7 @@ In his [Heiligenstadt Testament](https://de.wikipedia.org/wiki/Heiligenstädter_
 
 ## Does every form of suffering make us more productive?
 
-A severe headache would hardly motivate me to write an essay. [Experimental research on happiness and productivity](https://wrap.warwick.ac.uk/id/eprint/1335/) has demonstrated that happier individuals can be more productive on certain tasks. To reconcile this line of evidence with my experience, I distinguish between the capacity to work and the motivation to work. A neuroscientist suffering from a severe migraine may struggle to read while highly motivated to apply his insights to interventions.
+A severe headache would hardly motivate me to write an essay. [A study on happiness and productivity](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3470734#) demonstrated that happier individuals can be more productive. To reconcile this line of evidence with my experience, I distinguish between the capacity to work and the motivation to work. A neuroscientist suffering from a severe migraine may struggle to read while highly motivated to apply his insights to interventions.
 
 It is equally important to distinguish among different forms of suffering. A severe neurological injury can leave a person in a state of unresponsive wakefulness. Even the strongest motivation we might imagine would be insufficient to account for their capacity to engage in creative work. An emotional setback, such as a difficulty in an intimate relationship, can leave much of our cognitive capacity intact while profoundly changing what we choose to think about.
 
@@ -147,7 +147,7 @@ Imagine an observer capable of experiencing billions of years as I experience an
 
 Balance does not guarantee permanence.
 
-Achieving balance serves the purpose of finding the one, which in turn serves the purpose of living. More precisely, finding the one through balance means understanding which relationships among the parts sustain the integrity of the whole.
+Achieving balance serves the purpose of finding the one, which serves the purpose of living. Finding the one through balance means understanding which relationships among the parts sustain the integrity of the whole.
 
 ## The neuroscience behind pain as a muse
 
@@ -155,6 +155,4 @@ Why does the same lunch taste better after a morning of hard work? The [effort p
 
 Moreover, [pain and creativity share brain systems](https://pubmed.ncbi.nlm.nih.gov/41864252/).
 
-Can we reproduce the benefits without the suffering?
-
-As a cognitive neuroscientist, I believe that understanding how to enter a state of emotional distress and having the tools to do so can help me achieve balance.
+Can we reproduce the benefits without the suffering? As a cognitive neuroscientist, I believe that tools providing us control on creativity and emotional distress would help achieve balance.
